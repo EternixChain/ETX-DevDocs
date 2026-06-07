@@ -6,21 +6,47 @@ import starlight from '@astrojs/starlight';
 export default defineConfig({
 	integrations: [
 		starlight({
-			title: 'My Docs',
-			social: [{ icon: 'github', label: 'GitHub', href: 'https://github.com/withastro/starlight' }],
-			sidebar: [
+			title: 'ETX Docs',
+			head: [
 				{
-					label: 'Guides',
-					items: [
-						// Each item here is one entry in the navigation menu.
-						{ label: 'Example Guide', slug: 'guides/example' },
-					],
-				},
-				{
-					label: 'Reference',
-					items: [{ autogenerate: { directory: 'reference' } }],
+					tag: 'link',
+					attrs: {
+						rel: 'icon',
+						href: '/favicon.ico',
+					},
 				},
 			],
-		}),
-	],
-});
+			social: [{ icon: 'github', label: 'GitHub', href: 'https://github.com/EternixChain/ETX-DevDocs' }],
+			sidebar: [
+				{
+					label: 'Introduction',
+					items: [{autogenerate: {directory: 'introduction' } }],
+				},
+				{
+					label: 'Core Concepts',
+					items: [{autogenerate: {directory: 'core-concepts' } }],
+				},
+				{
+					label: 'Protocol Reference',
+					items: [{autogenerate: {directory: 'protocol-ref' } }],
+				},
+				{
+					label: 'Testnet',
+					items: [{autogenerate: {directory: 'Testnet' } }],
+				},
+				{
+					label: 'Developers',
+					items: [{autogenerate: {directory: 'developers' } }],
+				},
+				{
+					label: 'Contributing',
+					items: [{ autogenerate: { directory: 'contributing' } }],
+				},
+				{
+					label: 'Technical Specs',
+					items: [{ autogenerate: { directory: 'technical-specs' } }],
+				},
+		],
+				}),
+			],
+		});

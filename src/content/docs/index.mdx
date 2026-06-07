@@ -1,40 +1,28 @@
 ---
-title: Welcome to Starlight
-description: Get started building your docs site with Starlight.
-template: splash # Remove or comment out this line to display the site sidebar on this page.
+title: Eternix Documentation
+template: splash
 hero:
-  tagline: Congrats on setting up a new Starlight project!
-  image:
-    file: ../../assets/houston.webp
+  tagline: Documentation for the Eternix Layer-1 blockchain.
   actions:
-    - text: Example Guide
-      link: /guides/example/
+    - text: What is Eternix?
+      link: /introduction/what-is-eternix/
       icon: right-arrow
-    - text: Read the Starlight docs
-      link: https://starlight.astro.build
+      variant: primary
+    - text: How to Help
+      link: /contributing/how-to-help/
       icon: external
-      variant: minimal
 ---
 
 import { Card, CardGrid } from '@astrojs/starlight/components';
 
-## Next steps
-
-<CardGrid stagger>
-	<Card title="Update content" icon="pencil">
-		Edit `src/content/docs/index.mdx` to see this page change.
-	</Card>
-	<Card title="Change page layout" icon="document">
-		Delete `template: splash` in `src/content/docs/index.mdx` to display a
-		sidebar on this page.
-	</Card>
-	<Card title="Add new content" icon="add-document">
-		Add Markdown or MDX files to `src/content/docs` to create new pages.
-	</Card>
-	<Card title="Configure your site" icon="setting">
-		Edit your `sidebar` and other config in `astro.config.mjs`.
-	</Card>
-	<Card title="Read the docs" icon="open-book">
-		Learn more in [the Starlight Docs](https://starlight.astro.build/).
-	</Card>
+<CardGrid>
+  <Card title="Learn the Protocol" icon="open-book">
+    Start with the core ideas behind Proof of Ash, burn-offset rewards, and protocol-generated blocks.
+  </Card>
+  <Card title="Follow Development" icon="rocket">
+    See what exists today, what is being built next, and where the testnet currently stands.
+  </Card>
+  <Card title="Contribute" icon="heart">
+    Eternix is early, and useful help ranges from docs and testing to wallet, networking, and protocol review.
+  </Card>
 </CardGrid>

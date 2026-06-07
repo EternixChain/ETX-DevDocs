@@ -1,49 +1,71 @@
-# Starlight Starter Kit: Basics
+# Eternix Documentation
 
-[![Built with Starlight](https://astro.badg.es/v2/built-with-starlight/tiny.svg)](https://starlight.astro.build)
+Official documentation for Eternix, a Layer-1 blockchain focused on deterministic execution and irreversible economic commitment.
 
+## About Eternix
+
+Eternix is a Layer-1 blockchain built around:
+
+* Proof of Ash (PoAsh) consensus
+* Burn-based consensus weight
+* Slashable validator collateral
+* Protocol-generated fallback blocks
+* First-Class Tokens (FCTs)
+* EVM compatibility (planned)
+
+Learn more at:
+
+* Website: https://eternix.dev
+* Documentation: https://docs.eternix.dev
+
+## Local Development
+
+Install dependencies:
+
+```bash
+npm install
 ```
-npm create astro@latest -- --template starlight
+
+Start the development server:
+
+```bash
+npm run dev
 ```
 
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
+Build the documentation:
 
-## 🚀 Project Structure
-
-Inside of your Astro + Starlight project, you'll see the following folders and files:
-
-```
-.
-├── public/
-├── src/
-│   ├── assets/
-│   ├── content/
-│   │   └── docs/
-│   └── content.config.ts
-├── astro.config.mjs
-├── package.json
-└── tsconfig.json
+```bash
+npm run build
 ```
 
-Starlight looks for `.md` or `.mdx` files in the `src/content/docs/` directory. Each file is exposed as a route based on its file name.
+Preview the production build:
 
-Images can be added to `src/assets/` and embedded in Markdown with a relative link.
+```bash
+npm run preview
+```
 
-Static assets, like favicons, can be placed in the `public/` directory.
+## Contributing
 
-## 🧞 Commands
+Contributions are welcome.
 
-All commands are run from the root of the project, from a terminal:
+Examples include:
 
-| Command                   | Action                                           |
-| :------------------------ | :----------------------------------------------- |
-| `npm install`             | Installs dependencies                            |
-| `npm run dev`             | Starts local dev server at `localhost:4321`      |
-| `npm run build`           | Build your production site to `./dist/`          |
-| `npm run preview`         | Preview your build locally, before deploying     |
-| `npm run astro ...`       | Run CLI commands like `astro add`, `astro check` |
-| `npm run astro -- --help` | Get help using the Astro CLI                     |
+* Fixing typos
+* Improving explanations
+* Adding diagrams
+* Expanding documentation
+* Reporting inaccuracies
 
-## 👀 Want to learn more?
+See the Contributing section of the documentation for additional information.
 
-Check out [Starlight’s docs](https://starlight.astro.build/), read [the Astro documentation](https://docs.astro.build), or jump into the [Astro Discord server](https://astro.build/chat).
+## Status
+
+The Eternix protocol is currently under active development.
+
+Nothing described in these documents should be considered final or production-ready.
+
+Protocol details may change as testing and research continue.
+
+## License
+
+Documentation is licensed under the repository's license.
